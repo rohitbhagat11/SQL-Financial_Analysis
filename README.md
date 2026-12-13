@@ -73,13 +73,6 @@ The `finance_db` database stores transactions along with account, category and b
 
 
 
-
-## How to Run
-
-1. Create the database: run `database/finance_db.sql` in your SQL tool.
-2. Open `queries/kpi_queries.sql`.
-3. Run each query to get the answer to the matching KPI question (numbered 1 to 20).
-
 ## Key Findings
 
 - Total income, total expenses and savings rate
